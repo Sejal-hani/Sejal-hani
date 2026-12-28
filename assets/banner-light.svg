@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" width="900" height="170" role="img" aria-label="Sejal — Software, Backend and Security Engineering">
+  <defs>
+    <linearGradient id="accentLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="100%" stop-color="#1a7f37"/>
+    </linearGradient>
+    <linearGradient id="bgGlowLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f6f8fa"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <pattern id="gridLight" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#eaeef2" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="170" rx="12" fill="url(#bgGlowLight)" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect width="900" height="170" rx="12" fill="url(#gridLight)" opacity="0.8"/>
+
+  <rect x="28" y="32" width="4" height="106" rx="2" fill="url(#accentLight)"/>
+
+  <text x="50" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#1f2328" letter-spacing="-0.5">
+    Sejal
+  </text>
+
+  <text x="50" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0969da">
+    Software, Backend &amp; Security Engineering
+  </text>
+
+  <text x="50" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#57606a">
+    Python  ·  TypeScript  ·  C++  ·  PostgreSQL  ·  Node.js
+  </text>
+
+  <rect x="614" y="40" width="254" height="30" rx="15" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="632" cy="55" r="4" fill="#1a7f37"/>
+  <text x="646" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#24292f">
+    Open to SWE &amp; Security Roles
+  </text>
+</svg>
